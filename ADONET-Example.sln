@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ADONET-Example", "ADONET-Example\ADONET-Example.csproj", "{39B1EC8F-4570-4A62-B9FA-BF3D3C8CC0B0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{39B1EC8F-4570-4A62-B9FA-BF3D3C8CC0B0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39B1EC8F-4570-4A62-B9FA-BF3D3C8CC0B0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{39B1EC8F-4570-4A62-B9FA-BF3D3C8CC0B0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39B1EC8F-4570-4A62-B9FA-BF3D3C8CC0B0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
